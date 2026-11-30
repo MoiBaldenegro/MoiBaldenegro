@@ -47,7 +47,7 @@
 
 ### Recognition
 
-neww relic
+![new-relic-observavility-challenge](https://www.linkedin.com/feed/update/urn:li:activity:7252005612073467904/?rcm=ACoAAECnANoB-7K2uJmUWsbyfoXwGmUkQEnaQuA)
 
 
 ### Philosophy
